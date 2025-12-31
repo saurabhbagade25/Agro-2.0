@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Ramesh Farmer",
+    "mobile": "9876543210",
+    "password": "$2b$10$X.s.cWpXp.x.x.x.x.x.x.x.x.x.x.x.x",
+    "role": "farmer"
+  },
+  {
+    "id": 1766912296063,
+    "name": "Test User 1766912295888",
+    "mobile": "9912295889",
+    "password": "$2b$10$2tiItTno/IP/44KDPE5WDuV3u2c2vbxq77y5GF51DP0JTrNy4pVL.",
+    "role": "farmer"
+  },
+  {
+    "id": 1766912397876,
+    "name": "Ramesh",
+    "mobile": "9876543212",
+    "password": "$2b$10$49wWZskiWYHZVyr7CLdGI.tO4gGjPFtonhEx3voeZBlUgFLlwC/9.",
+    "role": "farmer"
+  }
+]

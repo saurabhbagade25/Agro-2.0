@@ -1,0 +1,154 @@
+[
+    {
+        "id": 1,
+        "name": "Hybrid Wheat Seeds (10kg)",
+        "price": 1200,
+        "stock": 50,
+        "image": "images/wheat_seeds.jpg",
+        "category": "Seeds"
+    },
+    {
+        "id": 2,
+        "name": "Organic Fertilizer (50kg)",
+        "price": 850,
+        "stock": 100,
+        "image": "images/fertilizer.jpg",
+        "category": "Fertilizers"
+    },
+    {
+        "id": 3,
+        "name": "Pesticide Sprayer Pump",
+        "price": 2500,
+        "stock": 20,
+        "image": "images/sprayer.jpg",
+        "category": "Tools"
+    },
+    {
+        "id": 4,
+        "name": "Solar Insect Trap",
+        "price": 1500,
+        "stock": 30,
+        "image": "images/insect_trap.jpg",
+        "category": "Tools"
+    },
+    {
+        "id": 5,
+        "name": "Drip Irrigation Kit (1 Acre)",
+        "price": 15000,
+        "stock": 10,
+        "image": "images/drip_irrigation.jpg",
+        "category": "Tools"
+    },
+    {
+        "id": 6,
+        "name": "Neem Oil Pesticide (1L)",
+        "price": 450,
+        "stock": 80,
+        "image": "images/neem_oil.jpg",
+        "category": "Pesticides"
+    },
+    {
+        "id": 7,
+        "name": "Vermicompost (10kg)",
+        "price": 300,
+        "stock": 150,
+        "image": "images/vermicompost.jpg",
+        "category": "Fertilizers"
+    },
+    {
+        "id": 8,
+        "name": "Bio-Fungicide (500g)",
+        "price": 600,
+        "stock": 40,
+        "image": "images/bio_fungicide.jpg",
+        "category": "Pesticides"
+    },
+    {
+        "id": 9,
+        "name": "Vegetable Seed Kit (12 Varieties)",
+        "price": 550,
+        "stock": 200,
+        "image": "images/veg_seeds.jpg",
+        "category": "Seeds"
+    },
+    {
+        "id": 10,
+        "name": "Mulching Sheet (400m)",
+        "price": 2200,
+        "stock": 25,
+        "image": "images/mulching_sheet.jpg",
+        "category": "Tools"
+    },
+    {
+        "id": 11,
+        "name": "Growth Promoter (1L)",
+        "price": 750,
+        "stock": 60,
+        "image": "images/growth_promoter.jpg",
+        "category": "Fertilizers"
+    },
+    {
+        "id": 12,
+        "name": "Sticky Traps (Pack of 20)",
+        "price": 300,
+        "stock": 100,
+        "image": "images/sticky_traps.jpg",
+        "category": "Tools"
+    },
+    {
+        "id": 13,
+        "name": "Cotton Seeds (BG-II)",
+        "price": 1800,
+        "stock": 60,
+        "image": "images/cotton_seeds.jpg",
+        "category": "Seeds"
+    },
+    {
+        "id": 14,
+        "name": "NPK 19:19:19 Fertilizer (1kg)",
+        "price": 120,
+        "stock": 200,
+        "image": "images/npk_fertilizer.jpg",
+        "category": "Fertilizers"
+    },
+    {
+        "id": 15,
+        "name": "Garden Tool Set (5 Pc)",
+        "price": 450,
+        "stock": 50,
+        "image": "images/garden_tools.jpg",
+        "category": "Tools"
+    },
+    {
+        "id": 16,
+        "name": "Coco Peat Block (5kg)",
+        "price": 250,
+        "stock": 120,
+        "image": "images/coco_peat.jpg",
+        "category": "Fertilizers"
+    },
+    {
+        "id": 17,
+        "name": "Water Soluble Calcium Nitrate",
+        "price": 80,
+        "stock": 100,
+        "image": "images/calcium_nitrate.jpg",
+        "category": "Fertilizers"
+    },
+    {
+        "id": 18,
+        "name": "Tomato Seeds (Hybrid)",
+        "price": 450,
+        "stock": 80,
+        "image": "images/tomato_seeds.jpg",
+        "category": "Seeds"
+    },
+    {
+        "id": 19,
+        "name": "Plant Protection Cover",
+        "price": 200,
+        "stock": 60,
+        "image": "images/plant_cover.jpg",
+        "category": "Tools"
+    }
+]

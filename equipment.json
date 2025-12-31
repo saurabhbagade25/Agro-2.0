@@ -1,0 +1,128 @@
+[
+    {
+        "id": 101,
+        "name": "John Deere 5310 Tractor",
+        "price": 850000,
+        "image": "images/tractor.jpg",
+        "category": "Tractors"
+    },
+    {
+        "id": 102,
+        "name": "Rotavator 6 Feet",
+        "price": 95000,
+        "image": "images/rotavator.jpg",
+        "category": "Implements"
+    },
+    {
+        "id": 103,
+        "name": "Drone Sprayer 10L",
+        "price": 450000,
+        "image": "images/drone_sprayer.jpg",
+        "category": "Modern Tech"
+    },
+    {
+        "id": 104,
+        "name": "Power Tiller 12HP",
+        "price": 120000,
+        "image": "images/power_tiller.jpg",
+        "category": "Implements"
+    },
+    {
+        "id": 105,
+        "name": "Laser Land Leveler",
+        "price": 350000,
+        "image": "images/land_leveler.jpg",
+        "category": "Modern Tech"
+    },
+    {
+        "id": 106,
+        "name": "Combine Harvester",
+        "price": 2200000,
+        "image": "images/harvester.jpg",
+        "category": "Harvesters"
+    },
+    {
+        "id": 107,
+        "name": "Seed Drill Machine",
+        "price": 55000,
+        "image": "images/seed_drill.jpg",
+        "category": "Machinery"
+    },
+    {
+        "id": 108,
+        "name": "Paddy Thresher",
+        "price": 85000,
+        "image": "images/thresher.jpg",
+        "category": "Harvesters"
+    },
+    {
+        "id": 109,
+        "name": "Cultivator 9 Tyres",
+        "price": 45000,
+        "image": "images/cultivator.jpg",
+        "category": "Implements"
+    },
+    {
+        "id": 110,
+        "name": "Chaff Cutter Electric",
+        "price": 18000,
+        "image": "images/chaff_cutter.jpg",
+        "category": "Machinery"
+    },
+    {
+        "id": 111,
+        "name": "Solar Water Pump 5HP",
+        "price": 220000,
+        "image": "images/solar_pump.jpg",
+        "category": "Modern Tech"
+    },
+    {
+        "id": 112,
+        "name": "Brush Cutter",
+        "price": 12000,
+        "image": "images/brush_cutter.jpg",
+        "category": "Tools"
+    },
+    {
+        "id": 113,
+        "name": "Mini Tractor 18HP",
+        "price": 250000,
+        "image": "images/mini_tractor.jpg",
+        "category": "Tractors"
+    },
+    {
+        "id": 114,
+        "name": "Potato Planter Automatic",
+        "price": 120000,
+        "image": "images/potato_planter.jpg",
+        "category": "Machinery"
+    },
+    {
+        "id": 115,
+        "name": "Sugarcane Harvester",
+        "price": 8500000,
+        "image": "images/sugarcane_harvester.jpg",
+        "category": "Harvesters"
+    },
+    {
+        "id": 116,
+        "name": "Baler Machine",
+        "price": 450000,
+        "image": "images/baler.jpg",
+        "category": "Machinery"
+    },
+    {
+        "id": 117,
+        "name": "Reaper Binder",
+        "price": 180000,
+        "image": "images/reaper_binder.jpg",
+        "category": "Harvesters"
+    },
+    {
+        "id": 118,
+        "name": "Post Hole Digger",
+        "price": 35000,
+        "image": "images/post_hole_digger.jpg",
+        "category": "Tools"
+    }
+]
