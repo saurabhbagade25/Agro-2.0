@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,44 +7,33 @@
     <link rel="stylesheet" href="css/style.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-
 <body class="auth-body">
-
     <div class="auth-wrapper">
-        <!-- Left Side: Image & Quote -->
         <div class="auth-image-side">
             <h2>Welcome Back!</h2>
             <p>"Agriculture is the most healthful, most useful, and most noble employment of man."</p>
             <p style="margin-top: 20px; font-weight: 600;">- George Washington</p>
         </div>
-
-        <!-- Right Side: Login Form -->
         <div class="auth-form-side">
             <a href="index.html" class="auth-back-link"><i class="fas fa-arrow-left"></i> Home</a>
-
             <h2>Login</h2>
             <p class="auth-subtext">Access your Agro 2.0 dashboard</p>
-
             <form onsubmit="event.preventDefault(); handleLogin();">
                 <div class="input-floating">
                     <input type="tel" id="mobile" required>
                     <label>Mobile Number</label>
                 </div>
-
                 <div class="input-floating">
                     <input type="password" id="password" required>
                     <label>Password</label>
                 </div>
-
                 <button type="submit" class="btn login-btn full-width"
                     style="margin-top: 10px; padding: 15px; border-radius: 30px; font-size: 1.1rem; box-shadow: 0 4px 15px rgba(47, 133, 90, 0.3);">
                     Sign In
                 </button>
-
                 <div class="auth-separator">
                     <span>or continue with</span>
                 </div>
-
                 <div class="social-login">
                     <button type="button" class="social-btn google">
                         <i class="fab fa-google"></i> Google
@@ -55,15 +43,14 @@
                     </button>
                 </div>
             </form>
-
             <div class="auth-footer" style="margin-top: 30px; text-align: center;">
                 <p>New to Agro 2.0? <a href="register.html"
                         style="color: var(--secondary-color); font-weight: bold;">Create Account</a></p>
             </div>
         </div>
     </div>
-
     <script src="js/auth.js"></script>
 </body>
+
 
 </html>
