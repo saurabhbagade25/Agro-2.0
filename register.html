@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,49 +7,37 @@
     <link rel="stylesheet" href="css/style.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-
 <body class="auth-body">
-
     <div class="auth-wrapper">
-
         <div class="auth-image-side"
             style="background-image: linear-gradient(rgba(214, 158, 46, 0.7), rgba(214, 158, 46, 0.9)), url('https://placehold.co/600x800/d69e2e/FFFFFF?text=Grow+With+Us');">
             <h2>Join the Community</h2>
             <p>Connect with thousands of farmers and get the best prices for your produce.</p>
         </div>
-
-
         <div class="auth-form-side">
             <a href="index.html" class="auth-back-link"><i class="fas fa-arrow-left"></i> Home</a>
-
             <h2>Register</h2>
             <p class="auth-subtext">Start your journey with Agro 2.0</p>
-
             <form onsubmit="event.preventDefault(); handleRegister();">
                 <div class="input-floating">
                     <input type="text" id="name" required>
                     <label>Full Name</label>
                 </div>
-
                 <div class="input-floating">
                     <input type="tel" id="mobile" required>
                     <label>Mobile Number</label>
                 </div>
-
                 <div class="input-floating">
                     <input type="password" id="password" required>
                     <label>Password</label>
                 </div>
-
                 <button type="submit" class="btn register-btn full-width"
                     style="margin-top: 10px; padding: 15px; border-radius: 30px; font-size: 1.1rem; box-shadow: 0 4px 15px rgba(214, 158, 46, 0.3);">
                     Create Account
                 </button>
-
                 <div class="auth-separator">
                     <span>or join with</span>
                 </div>
-
                 <div class="social-login">
                     <button type="button" class="social-btn google">
                         <i class="fab fa-google"></i> Google
@@ -60,15 +47,12 @@
                     </button>
                 </div>
             </form>
-
             <div class="auth-footer" style="margin-top: 30px; text-align: center;">
                 <p>Already have an account? <a href="login.html"
                         style="color: var(--primary-color); font-weight: bold;">Login here</a></p>
             </div>
         </div>
     </div>
-
     <script src="js/auth.js"></script>
 </body>
-
 </html>
